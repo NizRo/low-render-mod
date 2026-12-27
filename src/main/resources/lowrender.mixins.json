@@ -2,6 +2,12 @@
   "required": true,
   "package": "lowrender.mixin",
   "compatibilityLevel": "JAVA_21",
-  "client": ["OptionsMixin", "TickerMixin"],
-  "injectors": { "defaultRequire": 1 }
+  "client": [
+    "OptionsMixin",
+    "TickerMixin",
+    "KeyboardMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
 }
