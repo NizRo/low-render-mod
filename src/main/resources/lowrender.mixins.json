@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "lowrender.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OptionsMixin", "TickerMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

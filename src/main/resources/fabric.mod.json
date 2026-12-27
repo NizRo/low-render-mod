@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "lowrender",
+  "version": "1.0.1",
+  "name": "Low Render 0-1",
+  "description": "Render distance 0 and 1 + Pie Chart shows only block entities in range",
+  "environment": "client",
+  "entrypoints": {
+    "sodium:config_api_user": ["lowrender.SodiumSlider"]
+  },
+  "mixins": ["lowrender.mixins.json", "lowrender.sodium.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "1.21.11",
+    "sodium": ">=0.8.0"
+  }
+}

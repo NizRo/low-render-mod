@@ -1,0 +1,6 @@
+{
+  "required": false,
+  "package": "lowrender.compat",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OcclusionCullerMixin"]
+}

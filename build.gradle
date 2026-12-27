@@ -1,0 +1,23 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version '1.17-SNAPSHOT'
+}
+
+version = '1.0.1'
+
+repositories {
+    maven { url = 'https://maven.caffeinemc.net/releases' }
+    maven { url = 'https://api.modrinth.com/maven' }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings loom.officialMojangMappings()
+    modImplementation 'net.fabricmc:fabric-loader:0.18.4'
+    modImplementation 'net.caffeinemc:sodium-fabric-api:0.8.0+mc1.21.11'
+    modCompileOnly 'maven.modrinth:sodium:mc1.21.11-0.8.15-fabric'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
