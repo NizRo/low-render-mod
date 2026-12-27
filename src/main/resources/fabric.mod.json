@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "lowrender",
   "version": "1.0.3",
-  "name": "Low Render 0-1",
-  "description": "Render distance 0 and 1 + Pie Chart shows only block entities in range",
+  "name": "Low Render",
+  "description": "Render distance down to 0-1 chunks, with Sodium slider and F3+F / F3+Shift+F hotkeys",
   "environment": "client",
   "entrypoints": {
     "sodium:config_api_user": [
